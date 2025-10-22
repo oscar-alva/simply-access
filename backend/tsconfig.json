@@ -1,0 +1,21 @@
+{
+    "compilerOptions": {
+        "target": "es2022",
+        "module": "nodenext",
+        "moduleResolution": "nodenext",
+        "rootDir": "src",
+        "outDir": "dist",
+        "strict": true,
+        "esModuleInterop": true,
+        "skipLibCheck": true,
+        "sourceMap": true,
+        "resolveJsonModule": true
+    },
+    "include": ["src"],
+    "exclude": ["dist", "node_modules", "**/*.test.ts", "**/*.spec.ts"],
+    "ts-node": {
+        "esm": true,
+        "transpileOnly": true,
+        "swc": false
+    }
+}

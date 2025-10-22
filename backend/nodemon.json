@@ -1,0 +1,7 @@
+{
+    "watch": ["src"],
+    "ext": "ts,tsx,json",
+    "ignore": ["dist", "node_modules", "**/*.test.ts", "**/*.spec.ts"],
+    "exec": "node --loader ts-node/esm --enable-source-maps --inspect=9229 src/index.ts",
+    "delay": "100ms"
+}

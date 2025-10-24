@@ -3,9 +3,10 @@ node_modules/
 npm-debug.log*
 
 # Environment files
-.env
-backend/.env
-frontend/.env
+.env.*
+backend/.env.*
+frontend/.env.*
+!.env.example
 
 # Build artifacts
 dist/

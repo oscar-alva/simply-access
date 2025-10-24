@@ -1,0 +1,17 @@
+node_modules
+dist
+build
+coverage
+.next
+out
+.temp
+.tmp
+*.log
+package-lock.json
+# Vite / TS / tooling caches
+frontend/.vite
+**/*.tsbuildinfo
+
+# Generated files (adjust as needed)
+frontend/public/*
+backend/public/*

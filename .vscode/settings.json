@@ -1,0 +1,12 @@
+{
+    // Enable Prettier only for this workspace
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "editor.formatOnSave": true,
+
+    // Optional: also run ESLint fixes on save
+    "editor.codeActionsOnSave": {
+        "source.fixAll.eslint": "explicit"
+    },
+
+    "eslint.workingDirectories": [{ "mode": "auto" }]
+}
